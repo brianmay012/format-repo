@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-10T04:33:07.506900Z",
+  "_captured_run_id": "r_3641b203f1954c739da95b6ac04c1b97",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set SASUSER.B_RISE has 8 observations and 3 variables.",
+    "NOTE: PROCEDURE MEANS used"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

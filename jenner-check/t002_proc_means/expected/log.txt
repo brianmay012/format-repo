@@ -1,0 +1,51 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          options nodate nonumber;
+4          /* small stand-in for the sasuser.b_rise data set the script reads */
+5          data sasuser.b_rise;
+6             input id weight height;
+7             datalines;
+16         ;
+17         run;
+
+NOTE: The data set SASUSER.B_RISE has 8 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+18
+19         /*c1demo02*/
+20
+21         proc means data=sasuser.b_rise maxdec=4;
+22            var weight;
+23            title 'Descriptive Statistics Using PROC MEANS';
+24         run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+25
+26         proc means data=sasuser.b_rise
+27                    maxdec=4
+28                    n mean median std var q1 q3;
+29            var weight;
+30            title 'Selected Descriptive Statistics for weight';
+31         output out=teste
+32         n()=
+33         mean()=
+34         median()=
+35         std()=
+36         var()=
+37         q1()=
+38         q3()=
+39         / autoname autolabel;
+40         run;
+NOTE: The data set WORK.TESTE has 1 observations and 9 variables.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

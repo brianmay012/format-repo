@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_proc_print",
+  "source_file": "c1demo01.sas",
+  "source_blob_sha": "3a9bf2d9ab0d626d467888a81da44eb61e00d6be",
+  "source_commit": "e4de326aecf8aa46c0369a93fef355bd7218c763",
+  "notes": "PROC PRINT of sasuser.b_rise; script copied unmodified; autoexec supplies an 8-row stand-in data set"
+}
