@@ -1,0 +1,22 @@
+                                        Descriptive Statistics Using PROC MEANS
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : weight
+
+                           N            Mean         Std Dev         Minimum         Maximum
+                           -----------------------------------------------------------------
+                           8        170.0000         19.9213        142.0000        200.0000
+                           -----------------------------------------------------------------
+
+                                       Selected Descriptive Statistics for weight
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : weight
+
+         N            Mean          Median         Std Dev        Variance    Lower Quartile    Upper Quartile
+         -----------------------------------------------------------------------------------------------------
+         8        170.0000        170.0000         19.9213        396.8571          154.0000          185.0000
+         -----------------------------------------------------------------------------------------------------
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_proc_means",
+  "source_file": "c1demo02.sas",
+  "source_blob_sha": "7e0d55687c5086c76194e49c0ba58ce7020acb46",
+  "source_commit": "e4de326aecf8aa46c0369a93fef355bd7218c763",
+  "notes": "PROC MEANS descriptive statistics and OUTPUT OUT=; script copied unmodified; autoexec supplies an 8-row stand-in data set"
+}

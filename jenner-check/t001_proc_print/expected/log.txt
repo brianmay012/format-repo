@@ -1,0 +1,33 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          options nodate nonumber;
+4          /* small stand-in for the sasuser.b_rise data set the script reads */
+5          data sasuser.b_rise;
+6             input id weight height;
+7             datalines;
+16         ;
+17         run;
+
+NOTE: The data set SASUSER.B_RISE has 8 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+18
+19         /*c1demo01*/
+20
+21         options nodate nonumber;
+22         proc print data=sasuser.b_rise (obs=10);
+23            title 'Listing of the Cereal Data Set';
+24         run;
+
+NOTE: There were 8 observations read from the data set SASUSER.B_RISE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+25
+26
